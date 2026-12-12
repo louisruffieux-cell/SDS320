@@ -1,0 +1,52 @@
+# --- Projektordner (Daten, Modelle, Outputs) ---
+data/
+models/
+results/
+output/
+Output_alt/
+
+# --- Typische grosse Dateien (falls ausserhalb der Ordner) ---
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.bin
+*.rds
+*.rda
+*.RData
+*.zip
+*.tar.gz
+
+# --- macOS & Editoren ---
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.vscode/
+.idea/
+
+# --- Python & Jupyter ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# --- R & Quarto (falls im selben Repo genutzt) ---
+.Rhistory
+.Rapp.history
+.Rproj.user/
+.quarto/
+*_files/
