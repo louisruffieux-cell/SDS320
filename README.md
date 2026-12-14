@@ -54,7 +54,7 @@ Also adjust data_root and data_output with your paths at the beginning of  noteb
 
 Cap Corse scene: The geometry of the oil spill at cap corse was detected quite well. The length turned out to be 13% shorter than the ESA reported.
 Oil vs. look-alike: 15.8% of truue oil pixels were classified as look-alikes. Look-alikes on the other hand were only predicted as oil 2% of the times
-
+```text
 
 	Class	Reference pixels	Precision	Recall	F1	IoU
 ID						
@@ -64,7 +64,7 @@ ID
 4	Ship	11030	0.293	0.783	0.427	0.271
 5	Land	2877381	0.693	0.949	0.801	0.669
 
-
+```
 
 
 
