@@ -36,14 +36,18 @@ As a method semantic segmentation was chosen
 │   ├── test/
 │   │   ├── images/               # ROBORDER test images
 │   │   └── labels/               # Test RGB masks
-│   └── test2.tiff                # Sentinel-1 GeoTIFF of the 2018 Cap Corse oil spill
+│   └── corsica_scene.tiff                # Sentinel-1 GeoTIFF of the 2018 Cap Corse oil spill
 └── output/                       # Generated tiles, models, and predictions
 ```
 ## How to run
 
-git clone https://github.com/louisruffieux-cell/SDS320
-   cd project
-   pip install geoai-py torch torchvision rasterio numpy scipy matplotlib pandas scikit-learn tqdm jupyter
+```bash
+   git clone [https://github.com/louisruffieux-cell/SDS320.git](https://github.com/louisruffieux-cell/SDS320.git)
+   cd SDS320
+   conda env create -f environment.yml
+   conda activate sds320-oil-spill
+   ```
+
    
 download the training data and place them in the correct folder accordingly to the provided Repository structure
 
