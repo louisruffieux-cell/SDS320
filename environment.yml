@@ -1,0 +1,22 @@
+name: sds320-oil-spill
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip
+  - jupyter
+  - ipykernel
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pillow
+  - gdal
+  - rasterio
+  - tqdm
+  - pip:
+      - geoai-py
+      - torch
+      - torchvision
